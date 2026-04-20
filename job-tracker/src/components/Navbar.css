@@ -1,0 +1,20 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #020617;
+  padding: 15px 30px;
+  color: white;
+  border-bottom: 1px solid #334155;
+}
+
+.links a {
+  margin-left: 20px;
+  color: #cbd5f5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.links a:hover {
+  color: #3b82f6;
+}
